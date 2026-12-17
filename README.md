@@ -84,7 +84,7 @@
 | 078 | `batches/batch_078_10_prompts.md` | 10 | 2026-12-03 |
 | 079 | `batches/batch_079_10_prompts.md` | 10 | 2026-12-09 |
 | 080 | `batches/batch_080_10_prompts.md` | 10 | 2026-12-13 |
-| 081 | `batches/batch_081_10_prompts.md` | 10 | 2026-12-16 |
+| 081 | `batches/batch_081_10_prompts.md` | 10 | 2026-12-17 |
 
 累计可复制完整脚本：约 780+ （003 含完整 50 条；后续批次各新增 10 条热门风格）
 距 1000 目标：进行中
@@ -98,4 +98,4 @@
 - `jimeng_effects_collection.md` : 初始收集
 - `demo.txt` : 原始示例
 
-更新时间：2026-12-16
+更新时间：2026-12-17
